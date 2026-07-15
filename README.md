@@ -57,7 +57,7 @@ I'm a passionate Data Analyst who enjoys transforming raw data into meaningful i
 * Strengthen my machine learning and statistical analysis skills
 * Continuously improve my portfolio with real-world business case studies
 
-Let's Connect
+## Let's Connect
 * LinkedIn: Add your LinkedIn profile
 * Email: Add your email
 * Portfolio: Add your portfolio website

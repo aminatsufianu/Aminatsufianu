@@ -48,7 +48,6 @@ I'm a passionate Data Analyst who enjoys transforming raw data into meaningful i
 * Exploratory Data Analysis (EDA)
 * SQL Practice & Case Studies
 * Power BI Dashboards
-* Tableau Dashboards
 * Python Data Analysis Projects
 * Business Intelligence Reports
 
@@ -59,7 +58,7 @@ I'm a passionate Data Analyst who enjoys transforming raw data into meaningful i
 * Continuously improve my portfolio with real-world business case studies
 
 Let's Connect
-LinkedIn: Add your LinkedIn profile
-Email: Add your email
-Portfolio: Add your portfolio website
+* LinkedIn: Add your LinkedIn profile
+* Email: Add your email
+* Portfolio: Add your portfolio website
 

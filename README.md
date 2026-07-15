@@ -2,22 +2,22 @@
 
 I'm a passionate Data Analyst who enjoys transforming raw data into meaningful insights that support data-driven decision-making. I have experience in data cleaning, analysis, visualization, and reporting, and I'm constantly learning new tools and techniques to improve my analytical skills.
 
-# About Me
+## About Me
 Passionate about solving business problems with data
 Skilled in data cleaning, transformation, and analysis
 Experienced in creating interactive dashboards and visualizations
 Interested in business intelligence, predictive analytics, and data storytelling
 Currently expanding my knowledge in SQL optimization, Python, and Machine Learning
 
-# Tech Stack
+## Tech Stack
 
-# Languages
+# #Languages
 
 SQL
 Python
 
 
-# Data Analysis
+## Data Analysis
 
 Microsoft Excel
 Power Query
@@ -25,24 +25,24 @@ Power BI
 Pandas
 NumPy
 
-# Visualization
+## Visualization
 
 Power BI
 Matplotlib
 Plotly
 Excel Charts
 
-# Database
+## Database
 
 MySQL
 
-# Other Tools
+## Other Tools
 
 Git
 GitHub
 Jupyter Notebook
 
-# What You'll Find Here
+## What You'll Find Here
 
 Data Cleaning Projects
 Exploratory Data Analysis (EDA)
@@ -52,7 +52,7 @@ Tableau Dashboards
 Python Data Analysis Projects
 Business Intelligence Reports
 
-# Current Goals
+## Current Goals
 Build impactful end-to-end data analytics projects
 Contribute to open-source analytics projects
 Strengthen my machine learning and statistical analysis skills
